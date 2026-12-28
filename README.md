@@ -21,3 +21,7 @@ This research was completed on 26 December 2026, my daughter’s birthday. I lov
 ## Representative NR comparison supplement
 
 [Run the NR comparison on Google Colab](https://colab.research.google.com/github/MIsCORE-Research/MIsCORE-BBH-Pilot/blob/main/benchmark.ipynb) or use the [standalone Python benchmark](benchmark_run.py). Seven opened SXS geometries, two fixed inclinations, and standard PyCBC mismatch versus IMRPhenomXPHM. See [benchmark instructions and limits](BENCHMARK.md). The frozen pilot engine and existing three archives are unchanged.
+
+## All-Star 16 standard comparison
+
+[Run all 16 models on Colab](https://colab.research.google.com/github/MIsCORE-Research/MIsCORE-BBH-Pilot/blob/main/allstar16.ipynb) or use [Python instructions](ALLSTAR16.md). The common-range comparison includes 16 variants from the original roster, seven representative cases and two inclinations. Fast replay or full regeneration is selectable; all scores and unsupported statuses are shown. The original pilot is unchanged.

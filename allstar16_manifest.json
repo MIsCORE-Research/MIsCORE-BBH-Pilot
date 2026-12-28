@@ -1,0 +1,1126 @@
+{
+  "source_kind": "FRESH_LOCAL_GENERATION",
+  "generation_utc": "2026-12-28T09:03:57Z",
+  "allstar16_roster": [
+    "SEOBNRv5PHM_asym",
+    "SEOBNRv5PHM_sym",
+    "IMRPhenomXO4a",
+    "IMRPhenomXPNR",
+    "IMRPhenomXPHM",
+    "IMRPhenomXPHM_SpinTaylor",
+    "IMRPhenomTPHM",
+    "SEOBNRv4PHM",
+    "TEOBResumS_Dali",
+    "SEOBNRv5HM",
+    "SEOBNRv5EHM_e0",
+    "IMRPhenomXHM",
+    "IMRPhenomTHM",
+    "SEOBNRv4HM_PA",
+    "NRHybSur3dq8",
+    "NRSur7dq4"
+  ],
+  "events": [
+    {
+      "sid": "0002",
+      "geometry": "Equal-mass nonspinning",
+      "source": {
+        "id": "SXS:BBH:0002",
+        "resolution": "SXS_BBH_0002v2.0",
+        "file": "Lev6_Strain_N2.h5",
+        "sha256": "bce7947f8bbf488495bb429242df1c6ff90733ddf2d9b759aa19fdae18786e11",
+        "t_ref": 310.0,
+        "M_ref": 1.0,
+        "extrapolation_order": 2
+      },
+      "input": {
+        "q": 1.0,
+        "chi_eff": 0.0,
+        "chi_p": 0.0,
+        "om_ref": 0.0113390363206,
+        "f_ref_hz": 12.213088331300968,
+        "M_tot": 60.0,
+        "f_low": 20.0,
+        "f_high": 1024.0,
+        "ecc": 0.0001746,
+        "c1_lvk": [
+          -5.026201977874684e-10,
+          5.129815809101207e-10,
+          9.484006733073395e-08
+        ],
+        "c2_lvk": [
+          -1.341739093432135e-09,
+          -6.082112524932442e-10,
+          9.314798229294748e-08
+        ],
+        "L_lvk": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "n_lvk": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "cohort": "Train_469",
+      "original_n": 14006,
+      "original_u_min": -11500.314307737712,
+      "i": 8716,
+      "j": 14006,
+      "u_min": -4299.91638328962,
+      "u_max": 69.39346324617145,
+      "n": 5290,
+      "models": {
+        "SEOBNRv5PHM_asym": {
+          "status": "OK",
+          "generation_ms": 5414.14,
+          "source_mode_grid_sha256": "83083b7fee6d3439170ee1f0704cbffd6c4229e6de2aa5d3034197af4aa594e5",
+          "u_start": -15460.698386702818,
+          "u_end": 95.0
+        },
+        "SEOBNRv5PHM_sym": {
+          "status": "OK",
+          "generation_ms": 185.58,
+          "source_mode_grid_sha256": "8689d65f5290d74091fe708701c315482a8b2e01efd417ab45a41d64fb9f5c2b",
+          "u_start": -15460.698386702818,
+          "u_end": 95.0
+        },
+        "IMRPhenomXO4a": {
+          "status": "OK",
+          "generation_ms": 1173.89,
+          "source_mode_grid_sha256": "95bc21c4b6cf42bab8526e8e90c0b87fa11121e1d7fc49c7f8c0f2b8b48296ee",
+          "u_start": -16854.466451087716,
+          "u_end": 95.0
+        },
+        "IMRPhenomXPNR": {
+          "status": "OK",
+          "generation_ms": 641.02,
+          "source_mode_grid_sha256": "0977d00e0ec4fae68689e0fb428f07a06379cc7226f427b0bd00f563ba6f2d78",
+          "u_start": -16854.466451087716,
+          "u_end": 95.0
+        },
+        "IMRPhenomXPHM": {
+          "status": "OK",
+          "generation_ms": 1072.97,
+          "source_mode_grid_sha256": "5f079c58530849c72595af54e9dfc5b625880f1620e2d20374ed8485e9794262",
+          "u_start": -16854.466451087716,
+          "u_end": 95.0
+        },
+        "IMRPhenomXPHM_SpinTaylor": {
+          "status": "OK",
+          "generation_ms": 640.75,
+          "source_mode_grid_sha256": "780596ae2f8ef52d16fdc04f63a385e9a3270a36b2781a3105ed3c6725416e84",
+          "u_start": -16854.466451087716,
+          "u_end": 95.0
+        },
+        "IMRPhenomTPHM": {
+          "status": "OK",
+          "generation_ms": 131.83,
+          "source_mode_grid_sha256": "1004e27c4221372b76c41e929deab4c35cb845fda960f21ec8a6622b5615e42b",
+          "u_start": -14549.49612728084,
+          "u_end": 95.0
+        },
+        "SEOBNRv4PHM": {
+          "status": "OK",
+          "generation_ms": 1865.64,
+          "source_mode_grid_sha256": "1b79881c75961a3c9e864c4572514d1e8ab833110d4c712774df9c9c4a237387",
+          "u_start": -14538.756662730835,
+          "u_end": 95.0
+        },
+        "TEOBResumS_Dali": {
+          "status": "OK",
+          "generation_ms": 318.1,
+          "source_mode_grid_sha256": "deeaf45b3777c11b06d5a4ba1bb68b69a74b2304890e5c4ec90584287f807cd6",
+          "u_start": -13315.0,
+          "u_end": 95.0
+        },
+        "SEOBNRv5HM": {
+          "status": "OK",
+          "generation_ms": 60.28,
+          "source_mode_grid_sha256": "7fedada40b7a529551db9bed6cffd9cabb230e7c91e1e4c8d2f93d9bfdbf2062",
+          "u_start": -15460.698386702818,
+          "u_end": 95.0
+        },
+        "SEOBNRv5EHM_e0": {
+          "status": "OK",
+          "generation_ms": 151.13,
+          "source_mode_grid_sha256": "e39e01a36b1096d5da3180548fa215372236c8fba8a49792063f06039c9e19a8",
+          "u_start": -15461.524499360403,
+          "u_end": 95.0
+        },
+        "IMRPhenomXHM": {
+          "status": "OK",
+          "generation_ms": 21.49,
+          "source_mode_grid_sha256": "dc30ae5ba5aee3d67470c0ab3005cc8ef10290d7c5f7cd01eb5900c4f348f277",
+          "u_start": -16854.466451087716,
+          "u_end": 95.0
+        },
+        "IMRPhenomTHM": {
+          "status": "OK",
+          "generation_ms": 59.7,
+          "source_mode_grid_sha256": "47bf071526224afcbd42f977d66da89872716bc1940c577d7f5e5ed1675d227e",
+          "u_start": -14549.49612728084,
+          "u_end": 95.0
+        },
+        "SEOBNRv4HM_PA": {
+          "status": "OK",
+          "generation_ms": 174.25,
+          "source_mode_grid_sha256": "facbdeb24aca55cd9380dc00f04d087c501e7aa67e3c8cbe83df67471af53321",
+          "u_start": -14537.930550073143,
+          "u_end": 95.0
+        },
+        "NRHybSur3dq8": {
+          "status": "OK",
+          "generation_ms": 125.5,
+          "source_mode_grid_sha256": "011b39801c1c24caba5b5beaa277f0e4c62b66ea1754b30fc104536b9bb7bc07",
+          "u_start": -14551.5,
+          "u_end": 95.0
+        },
+        "NRSur7dq4": {
+          "status": "OK",
+          "generation_ms": 18.51,
+          "source_mode_grid_sha256": "526bbbfe7db67549a799b21fb9ccd79cec751780a83a84f27171d0bfd26a8d49",
+          "u_start": -4300.0,
+          "u_end": 95.0
+        }
+      },
+      "official_count": 16
+    },
+    {
+      "sid": "1110",
+      "geometry": "Unequal-mass nonspinning",
+      "source": {
+        "id": "SXS:BBH:1110",
+        "resolution": "1",
+        "file": "Strain_N2.h5",
+        "sha256": "bd73e9a66e28bb83752c7e97305ffa23734d3b642d5797e781e7f4b764e0f5f5",
+        "t_ref": 1090.0,
+        "M_ref": 0.9999986281214359,
+        "extrapolation_order": 2
+      },
+      "input": {
+        "q": 7.000001044877076,
+        "chi_eff": 0.0,
+        "chi_p": 0.0,
+        "om_ref": 0.0067845096586477,
+        "f_ref_hz": 5.845986442082015,
+        "M_tot": 75.0,
+        "f_low": 20.0,
+        "f_high": 1024.0,
+        "ecc": 0.0002972,
+        "c1_lvk": [
+          -4.084557618067965e-09,
+          6.493743128074233e-09,
+          3.7825144096380833e-06
+        ],
+        "c2_lvk": [
+          -1.2485417185087956e-08,
+          -2.572605634846302e-09,
+          -2.034210809968367e-07
+        ],
+        "L_lvk": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "n_lvk": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "cohort": "External12",
+      "original_n": 37933,
+      "original_u_min": -24999.49080202827,
+      "i": 22203,
+      "j": 37933,
+      "u_min": -10325.747331030474,
+      "u_max": 69.39346324617145,
+      "n": 15730,
+      "models": {
+        "NRSur7dq4": {
+          "status": "OUTSIDE_OFFICIAL_RANGE",
+          "detail": "UNSUPPORTED_HIGHQ"
+        },
+        "SEOBNRv5PHM_asym": {
+          "status": "OK",
+          "generation_ms": 218.78,
+          "source_mode_grid_sha256": "6df039431f0a774f3947881101c34da38e51908179d1bee56d315c796968a640",
+          "u_start": -12100.237318178655,
+          "u_end": 95.0
+        },
+        "SEOBNRv5PHM_sym": {
+          "status": "OK",
+          "generation_ms": 192.36,
+          "source_mode_grid_sha256": "0bebd938a18afb0bbdc642af6a3699b5b5c7a8df30b3b585cf8dbafa98f48423",
+          "u_start": -12100.237318178655,
+          "u_end": 95.0
+        },
+        "IMRPhenomXO4a": {
+          "status": "OK",
+          "generation_ms": 851.58,
+          "source_mode_grid_sha256": "d82d5e7caf3e28d5b87d16ce34a275509f463648c1c9967399bbea70b024f024",
+          "u_start": -14762.849718299158,
+          "u_end": 95.0
+        },
+        "IMRPhenomXPNR": {
+          "status": "OK",
+          "generation_ms": 522.36,
+          "source_mode_grid_sha256": "eeb47f1659c9cf6933f51d65e08b1025af7aee69d6aa375c31c999dac3274f52",
+          "u_start": -14762.849718299158,
+          "u_end": 95.0
+        },
+        "IMRPhenomXPHM": {
+          "status": "OK",
+          "generation_ms": 868.47,
+          "source_mode_grid_sha256": "29d87ebd359ec6f29b13979ea337e0781646566cc84c2d8f65a93c267a6d4656",
+          "u_start": -14762.849718299158,
+          "u_end": 95.0
+        },
+        "IMRPhenomXPHM_SpinTaylor": {
+          "status": "OK",
+          "generation_ms": 537.79,
+          "source_mode_grid_sha256": "32177a03accde8c21bfbbc84ba0106b7431c9900adf13a0b85785adeb61b2817",
+          "u_start": -14762.849718299158,
+          "u_end": 95.0
+        },
+        "IMRPhenomTPHM": {
+          "status": "OK",
+          "generation_ms": 145.28,
+          "source_mode_grid_sha256": "6f6d036b59f065ad6bf3d937610e2007fe193d63d6a7795403609d70a33abc6c",
+          "u_start": -11347.483466064594,
+          "u_end": 95.0
+        },
+        "SEOBNRv4PHM": {
+          "status": "OK",
+          "generation_ms": 1998.34,
+          "source_mode_grid_sha256": "e2448bce6280d23e95837eefeb7ad7770f1a531e19e3c7962156321b10ef3f27",
+          "u_start": -11340.874564803053,
+          "u_end": 95.0
+        },
+        "TEOBResumS_Dali": {
+          "status": "OK",
+          "generation_ms": 208.64,
+          "source_mode_grid_sha256": "9143772c32e1c4e2a4fd0cdafdadc249e075ff86c5090df49185664cc9386a20",
+          "u_start": -10326.0,
+          "u_end": 95.0
+        },
+        "SEOBNRv5HM": {
+          "status": "OK",
+          "generation_ms": 64.36,
+          "source_mode_grid_sha256": "4bc935cb36df944b42912957de6dd0d6cc0fa89228664fdc4f87a52b09f302ad",
+          "u_start": -12100.237318178655,
+          "u_end": 95.0
+        },
+        "SEOBNRv5EHM_e0": {
+          "status": "OK",
+          "generation_ms": 157.14,
+          "source_mode_grid_sha256": "e1620658ceccdeaa0abbcdbf5fcd69a9722c6db251bca3d81cada7ce9c4fc82e",
+          "u_start": -12100.898208304723,
+          "u_end": 95.0
+        },
+        "IMRPhenomXHM": {
+          "status": "OK",
+          "generation_ms": 20.08,
+          "source_mode_grid_sha256": "5c04c709efa4cf284dc4ef1c1c14c6601634a336f09fd82a2513b564c264ba24",
+          "u_start": -14762.849718299158,
+          "u_end": 95.0
+        },
+        "IMRPhenomTHM": {
+          "status": "OK",
+          "generation_ms": 58.7,
+          "source_mode_grid_sha256": "7f78b8ed68b1ed33321c9e251356b2f152234813fedbf3ee02c35f2cd74274b2",
+          "u_start": -11347.483466064594,
+          "u_end": 95.0
+        },
+        "SEOBNRv4HM_PA": {
+          "status": "OK",
+          "generation_ms": 193.49,
+          "source_mode_grid_sha256": "01cbfa108cc0d314c5bc93489809c860085424f40a3916d16dcd158c6e45ccf0",
+          "u_start": -11340.2136746769,
+          "u_end": 95.0
+        },
+        "NRHybSur3dq8": {
+          "status": "OK",
+          "generation_ms": 82.25,
+          "source_mode_grid_sha256": "c3cf3f8080fc1786af9c2fe553d2d0169bb42eef2bab2b74869d7ff0f3177112",
+          "u_start": -11349.0,
+          "u_end": 95.0
+        }
+      },
+      "official_count": 15
+    },
+    {
+      "sid": "0251",
+      "geometry": "Aligned spin",
+      "source": {
+        "id": "SXS:BBH:0251",
+        "resolution": "Lev5",
+        "file": "Strain_N2.h5",
+        "sha256": "32a0f30230b861d143c6c55c2e2cb30720235940978fcaa81f78d3bb0a308340",
+        "t_ref": 220.0,
+        "M_ref": 1.0,
+        "extrapolation_order": 2
+      },
+      "input": {
+        "q": 1.9999700352746528,
+        "chi_eff": 0.3,
+        "chi_p": 0.0,
+        "om_ref": 0.0151422449398301,
+        "f_ref_hz": 16.30946138238972,
+        "M_tot": 60.0,
+        "f_low": 20.0,
+        "f_high": 1024.0,
+        "ecc": 0.0,
+        "c1_lvk": [
+          5.249570529279857e-13,
+          -1.932348539805018e-12,
+          0.299963708058
+        ],
+        "c2_lvk": [
+          1.27390718713891e-12,
+          -1.7533052960023866e-12,
+          0.299942015187
+        ],
+        "L_lvk": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "n_lvk": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "cohort": "Fresh24",
+      "original_n": 7537,
+      "original_u_min": -6156.191525124734,
+      "i": 2248,
+      "j": 7537,
+      "u_min": -4299.090270631927,
+      "u_max": 69.39346324617236,
+      "n": 5289,
+      "models": {
+        "SEOBNRv5PHM_asym": {
+          "status": "OK",
+          "generation_ms": 169.86,
+          "source_mode_grid_sha256": "d8291681d50d4813d01c738bca90cb72dd9a39b3e80aca95aa6ddadfeb144663",
+          "u_start": -8236.343196122207,
+          "u_end": 95.0
+        },
+        "SEOBNRv5PHM_sym": {
+          "status": "OK",
+          "generation_ms": 148.32,
+          "source_mode_grid_sha256": "b5b34847ec6e87ac90eacf3f6fc8e71feee2245e47d90dfe127bcec98f968f15",
+          "u_start": -8236.343196122207,
+          "u_end": 95.0
+        },
+        "IMRPhenomXO4a": {
+          "status": "OK",
+          "generation_ms": 848.77,
+          "source_mode_grid_sha256": "a9cba560342264113ed67b02193422a9efee96140274c25783787e3374c2dc22",
+          "u_start": -8767.875495642898,
+          "u_end": 95.0
+        },
+        "IMRPhenomXPNR": {
+          "status": "OK",
+          "generation_ms": 635.16,
+          "source_mode_grid_sha256": "2d9ab1f567085052fa4c9b983c3e0bb8a88f5c9dc552bb4ff15d39bc026effb3",
+          "u_start": -8767.875495642898,
+          "u_end": 95.0
+        },
+        "IMRPhenomXPHM": {
+          "status": "OK",
+          "generation_ms": 850.76,
+          "source_mode_grid_sha256": "bcf7aaed9c4c4733c1414cfdcdbabf2741139af6e8d20a575ece54c2d29c6c74",
+          "u_start": -8767.875495642898,
+          "u_end": 95.0
+        },
+        "IMRPhenomXPHM_SpinTaylor": {
+          "status": "OK",
+          "generation_ms": 638.81,
+          "source_mode_grid_sha256": "d2629c55e891b332374c5e81bb3a5eaea7e37071c6d146e11d9f70d3efa1d875",
+          "u_start": -8767.875495642898,
+          "u_end": 95.0
+        },
+        "IMRPhenomTPHM": {
+          "status": "OK",
+          "generation_ms": 78.82,
+          "source_mode_grid_sha256": "5094b444cbb659f724542dde952930e674d3d8d13043d6424b3433661b2cf716",
+          "u_start": -7756.371743075164,
+          "u_end": 95.0
+        },
+        "SEOBNRv4PHM": {
+          "status": "OK",
+          "generation_ms": 1544.47,
+          "source_mode_grid_sha256": "cab1e2bab70665859fc99297f74f1cd59f9d0ebb209f9d9cd4bab08d5049b808",
+          "u_start": -7748.936729155932,
+          "u_end": 95.0
+        },
+        "TEOBResumS_Dali": {
+          "status": "OK",
+          "generation_ms": 153.86,
+          "source_mode_grid_sha256": "952c53a869cc77c13336b98f6bfb467f2089fbee6a0e60885f964d182a5efeb3",
+          "u_start": -7102.5,
+          "u_end": 95.0
+        },
+        "SEOBNRv5HM": {
+          "status": "OK",
+          "generation_ms": 67.32,
+          "source_mode_grid_sha256": "4d081cd6cae1d03108a16faae588cf0dafa87ec3014b311470e5de7c2ed8d76f",
+          "u_start": -8236.343196122207,
+          "u_end": 95.0
+        },
+        "SEOBNRv5EHM_e0": {
+          "status": "OK",
+          "generation_ms": 156.68,
+          "source_mode_grid_sha256": "15661b7acea06e99737a4e2c98b2acf27a72d97cf5c90f7277fef848b4f6feec",
+          "u_start": -8236.343196122207,
+          "u_end": 95.0
+        },
+        "IMRPhenomXHM": {
+          "status": "OK",
+          "generation_ms": 23.12,
+          "source_mode_grid_sha256": "32ea16d6f059b44157a6272222e572404c74fc27c8e03f5087ee7137fb826936",
+          "u_start": -8767.875495642898,
+          "u_end": 95.0
+        },
+        "IMRPhenomTHM": {
+          "status": "OK",
+          "generation_ms": 41.96,
+          "source_mode_grid_sha256": "38369dabf0d5d308e38cfc92998de690056debb8687456b13e96d7acf93b1a75",
+          "u_start": -7756.371743075164,
+          "u_end": 95.0
+        },
+        "SEOBNRv4HM_PA": {
+          "status": "OK",
+          "generation_ms": 160.56,
+          "source_mode_grid_sha256": "17378f1c571ba26703883a6af354ef8e371ec5a8fce3ee4844936e40d58d1b76",
+          "u_start": -7748.110616498239,
+          "u_end": 95.0
+        },
+        "NRHybSur3dq8": {
+          "status": "OK",
+          "generation_ms": 68.93,
+          "source_mode_grid_sha256": "80cd27e821ef606716d2b0fda3e70b6d438c8481b4c4f77987531a137b0baa28",
+          "u_start": -7760.0,
+          "u_end": 95.0
+        },
+        "NRSur7dq4": {
+          "status": "OK",
+          "generation_ms": 15.08,
+          "source_mode_grid_sha256": "ab4e142672637d200ace0f92c557e00040623275977dff128094cb62862595f0",
+          "u_start": -4299.5,
+          "u_end": 95.0
+        }
+      },
+      "official_count": 16
+    },
+    {
+      "sid": "1418",
+      "geometry": "Anti-aligned spin",
+      "source": {
+        "id": "SXS:BBH:1418",
+        "resolution": "Lev3",
+        "file": "Strain_N2.h5",
+        "sha256": "f2eedc73007c5ccccfc3b04ea701d2b6d0c6e9a9e23d1e3ce130e64875bd8386",
+        "t_ref": 1110.0,
+        "M_ref": 1.0,
+        "extrapolation_order": 2
+      },
+      "input": {
+        "q": 3.999937819661312,
+        "chi_eff": -0.42,
+        "chi_p": 0.0,
+        "om_ref": 0.0091054672516339,
+        "f_ref_hz": 9.807348058312655,
+        "M_tot": 60.0,
+        "f_low": 20.0,
+        "f_high": 1024.0,
+        "ecc": 0.0002123,
+        "c1_lvk": [
+          2.9951985604859816e-08,
+          4.108974026579636e-08,
+          -0.4000294356593013
+        ],
+        "c2_lvk": [
+          6.343844563977857e-08,
+          8.65239193421178e-09,
+          -0.49998560121664304
+        ],
+        "L_lvk": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "n_lvk": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "cohort": "Fresh24",
+      "original_n": 30347,
+      "original_u_min": -24999.821247091346,
+      "i": 25057,
+      "j": 30347,
+      "u_min": -4299.916383289619,
+      "u_max": 69.39346324617145,
+      "n": 5290,
+      "models": {
+        "SEOBNRv5PHM_asym": {
+          "status": "OK",
+          "generation_ms": 258.98,
+          "source_mode_grid_sha256": "5c74f26bbd5422d88427ab85de2518eaf4153a7e730e8850d733df1092a27723",
+          "u_start": -14516.451619083191,
+          "u_end": 95.0
+        },
+        "SEOBNRv5PHM_sym": {
+          "status": "OK",
+          "generation_ms": 227.57,
+          "source_mode_grid_sha256": "ee374afd192c81170a7ebab2d789e5531396c16c46a59fc2d97b62209dc9a35d",
+          "u_start": -14516.451619083191,
+          "u_end": 95.0
+        },
+        "IMRPhenomXO4a": {
+          "status": "OK",
+          "generation_ms": 1094.14,
+          "source_mode_grid_sha256": "d974e8e16057de64737dd48b0161459ac200274665f796e9f602f08dc96f782d",
+          "u_start": -18297.46327637443,
+          "u_end": 95.0
+        },
+        "IMRPhenomXPNR": {
+          "status": "OK",
+          "generation_ms": 657.75,
+          "source_mode_grid_sha256": "5bd6f8e73e762634890370fa8a23ee007a1a9e28499b20b47d2dc990ac670fc7",
+          "u_start": -18297.46327637443,
+          "u_end": 95.0
+        },
+        "IMRPhenomXPHM": {
+          "status": "OK",
+          "generation_ms": 1095.44,
+          "source_mode_grid_sha256": "9d408aa7a4d7b804774d49aa426ed211af4cc73a7057a851f4c596ca61adc8e5",
+          "u_start": -18297.46327637443,
+          "u_end": 95.0
+        },
+        "IMRPhenomXPHM_SpinTaylor": {
+          "status": "OK",
+          "generation_ms": 676.48,
+          "source_mode_grid_sha256": "3061b46db3b67778b0493e9ca6d27f2f508c419fe772e9da9a26de9c847dcaee",
+          "u_start": -18297.46327637443,
+          "u_end": 95.0
+        },
+        "IMRPhenomTPHM": {
+          "status": "OK",
+          "generation_ms": 153.18,
+          "source_mode_grid_sha256": "b694f25c70d2efec6636750077248895c983353f3a9539466671302ffb39ef57",
+          "u_start": -13599.46657093443,
+          "u_end": 95.0
+        },
+        "SEOBNRv4PHM": {
+          "status": "OK",
+          "generation_ms": 1957.73,
+          "source_mode_grid_sha256": "afe8f89b9962c6cff57f1b3e720619226469d6bc469359d4de444ff9fdf679a3",
+          "u_start": -13587.900993726735,
+          "u_end": 95.0
+        },
+        "TEOBResumS_Dali": {
+          "status": "OK",
+          "generation_ms": 244.6,
+          "source_mode_grid_sha256": "03d9a4e3866c26e0da40915f4a1eea17f97cd0fcf0e9c666062408800f6a659e",
+          "u_start": -12365.0,
+          "u_end": 95.0
+        },
+        "SEOBNRv5HM": {
+          "status": "OK",
+          "generation_ms": 60.7,
+          "source_mode_grid_sha256": "68698b4c23491f9285cc4b3e0ad7edd4cedeb61bafe992313255aee407a20f3d",
+          "u_start": -14516.451619083191,
+          "u_end": 95.0
+        },
+        "SEOBNRv5EHM_e0": {
+          "status": "OK",
+          "generation_ms": 152.79,
+          "source_mode_grid_sha256": "1f71861505b2aa606c7fcd1ee9f176e127112dc73b3702bbf2107478f64a2667",
+          "u_start": -14516.451619083191,
+          "u_end": 95.0
+        },
+        "IMRPhenomXHM": {
+          "status": "OK",
+          "generation_ms": 23.72,
+          "source_mode_grid_sha256": "e74ae782da059d813b15f796a97f109d2d449dc06c8febfc02c6b237bc7d4539",
+          "u_start": -18297.46327637443,
+          "u_end": 95.0
+        },
+        "IMRPhenomTHM": {
+          "status": "OK",
+          "generation_ms": 54.37,
+          "source_mode_grid_sha256": "e0e27839da32f975d35f6eb44bf899df63a0f1f09b1291f796ab3fabf0cca8b9",
+          "u_start": -13599.46657093443,
+          "u_end": 95.0
+        },
+        "SEOBNRv4HM_PA": {
+          "status": "OK",
+          "generation_ms": 167.85,
+          "source_mode_grid_sha256": "3fe87bc072b6d4f766711a16ba091b1bd9552455bcdd21b6df1deb9bac2ed8ca",
+          "u_start": -13587.074881069042,
+          "u_end": 95.0
+        },
+        "NRHybSur3dq8": {
+          "status": "OK",
+          "generation_ms": 76.36,
+          "source_mode_grid_sha256": "a89c14a7088e3b245ccd65f980c0eefb3bb3def9877a95412dd4bc211510b5fa",
+          "u_start": -13601.5,
+          "u_end": 95.0
+        },
+        "NRSur7dq4": {
+          "status": "OK",
+          "generation_ms": 15.48,
+          "source_mode_grid_sha256": "2d6f012de9fa92e38df3eb376933b1af682a2a2e52e0305d48b14e80d32c236b",
+          "u_start": -4300.0,
+          "u_end": 95.0
+        }
+      },
+      "official_count": 16
+    },
+    {
+      "sid": "1406",
+      "geometry": "Moderate precession",
+      "source": {
+        "id": "SXS:BBH:1406",
+        "resolution": "Lev3",
+        "file": "Strain_N2.h5",
+        "sha256": "bd77d794cbb4935b57737f69854ddb19879057b7177882e89f91befdead9f6c3",
+        "t_ref": 1565.0,
+        "M_ref": 1.0,
+        "extrapolation_order": 2
+      },
+      "input": {
+        "q": 1.5980052493715724,
+        "chi_eff": 0.206,
+        "chi_p": 0.406,
+        "om_ref": 0.0081445367039414,
+        "f_ref_hz": 8.77234567121448,
+        "M_tot": 60.0,
+        "f_low": 20.0,
+        "f_high": 1024.0,
+        "ecc": 6.33e-05,
+        "c1_lvk": [
+          -0.33054737077555646,
+          0.23564113861284203,
+          0.2504408773515398
+        ],
+        "c2_lvk": [
+          -0.367629751065877,
+          -0.10775217357017915,
+          0.1358045529446809
+        ],
+        "L_lvk": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "n_lvk": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "cohort": "Fresh24",
+      "original_n": 30347,
+      "original_u_min": -24999.821247091346,
+      "i": 25058,
+      "j": 30347,
+      "u_min": -4299.090270631928,
+      "u_max": 69.39346324617145,
+      "n": 5289,
+      "models": {
+        "SEOBNRv5HM": {
+          "status": "OUTSIDE_OFFICIAL_RANGE",
+          "detail": "UNSUPPORTED_PRECESSING"
+        },
+        "SEOBNRv5EHM_e0": {
+          "status": "OUTSIDE_OFFICIAL_RANGE",
+          "detail": "UNSUPPORTED_PRECESSING"
+        },
+        "IMRPhenomXHM": {
+          "status": "OUTSIDE_OFFICIAL_RANGE",
+          "detail": "UNSUPPORTED_PRECESSING"
+        },
+        "IMRPhenomTHM": {
+          "status": "OUTSIDE_OFFICIAL_RANGE",
+          "detail": "UNSUPPORTED_PRECESSING"
+        },
+        "SEOBNRv4HM_PA": {
+          "status": "OUTSIDE_OFFICIAL_RANGE",
+          "detail": "UNSUPPORTED_PRECESSING"
+        },
+        "NRHybSur3dq8": {
+          "status": "OUTSIDE_OFFICIAL_RANGE",
+          "detail": "UNSUPPORTED_PRECESSING"
+        },
+        "SEOBNRv5PHM_asym": {
+          "status": "OK",
+          "generation_ms": 255.87,
+          "source_mode_grid_sha256": "fb8545fbc2e444e842f3ca8a9f4072529c658b6a87a1e185d531f2fc635f398e",
+          "u_start": -11603.578388438567,
+          "u_end": 95.0
+        },
+        "SEOBNRv5PHM_sym": {
+          "status": "OK",
+          "generation_ms": 230.77,
+          "source_mode_grid_sha256": "3e82b34246982b78c3726bdf4da70b9b63886e9060d433a166cba99c7d68ed01",
+          "u_start": -11603.578388438567,
+          "u_end": 95.0
+        },
+        "IMRPhenomXO4a": {
+          "status": "OK",
+          "generation_ms": 850.29,
+          "source_mode_grid_sha256": "5fd43e657ddbd6309649a0bb6cc7c678e8013b9028b8c041768f9b85e388350f",
+          "u_start": -12365.644716800654,
+          "u_end": 95.0
+        },
+        "IMRPhenomXPNR": {
+          "status": "OK",
+          "generation_ms": 972.59,
+          "source_mode_grid_sha256": "1bcac911506b365ce4f67d308c8668757d9c33bb8ac84cb8d8f6041e95523f96",
+          "u_start": -12365.644716800654,
+          "u_end": 95.0
+        },
+        "IMRPhenomXPHM": {
+          "status": "OK",
+          "generation_ms": 1682.01,
+          "source_mode_grid_sha256": "d48dc7c469229b97807642b59024d2c06e6eb956cbd86e5eb0a460f8a053016d",
+          "u_start": -12365.644716800654,
+          "u_end": 95.0
+        },
+        "IMRPhenomXPHM_SpinTaylor": {
+          "status": "OK",
+          "generation_ms": 771.9,
+          "source_mode_grid_sha256": "66adf496dac49d4bf733ad62d36dd3268336cfe525c6d699001322931a3f2675",
+          "u_start": -12365.644716800654,
+          "u_end": 95.0
+        },
+        "IMRPhenomTPHM": {
+          "status": "OK",
+          "generation_ms": 135.15,
+          "source_mode_grid_sha256": "46b745e4d753b3478c24f425bc3994e2da4f0e76b5e168e139db33c4ced24bb8",
+          "u_start": -10916.252658749092,
+          "u_end": 95.0
+        },
+        "SEOBNRv4PHM": {
+          "status": "OK",
+          "generation_ms": 3151.12,
+          "source_mode_grid_sha256": "ee4f064a3be95658500b5c9e5ba2cbed4002016fffd9f94ba22b9e48e2c21318",
+          "u_start": -10905.51319419909,
+          "u_end": 95.0
+        },
+        "TEOBResumS_Dali": {
+          "status": "OK",
+          "generation_ms": 383.31,
+          "source_mode_grid_sha256": "ff517e82e4460903da83211505baa2b0e8e508e4b986f81b7e4a9ea22fe3ce2a",
+          "u_start": -9995.0,
+          "u_end": 95.0
+        },
+        "NRSur7dq4": {
+          "status": "OK",
+          "generation_ms": 16.38,
+          "source_mode_grid_sha256": "b7fd329e2bf17c841a4fb1cd9e0e66863e90f9d648ce6e695bc9cff7ca6cad96",
+          "u_start": -4299.5,
+          "u_end": 95.0
+        }
+      },
+      "official_count": 10
+    },
+    {
+      "sid": "2683",
+      "geometry": "High mass ratio / strong precession",
+      "source": {
+        "id": "SXS:BBH:2683",
+        "resolution": "SXS_BBH_2683",
+        "file": "Lev4_Strain_N2.h5",
+        "sha256": "8a249309f61d37091cee73ff641aa11dbfdc025cc211d070b0bb08093ca6efcc",
+        "t_ref": 1304.0,
+        "M_ref": 1.0,
+        "extrapolation_order": 2
+      },
+      "input": {
+        "q": 7.99814111112113,
+        "chi_eff": 0.007,
+        "chi_p": 0.8,
+        "om_ref": 0.0170670255953623,
+        "f_ref_hz": 18.382610766494548,
+        "M_tot": 60.0,
+        "f_low": 22.0,
+        "f_high": 1024.0,
+        "ecc": 7.04e-05,
+        "c1_lvk": [
+          0.7998091888678268,
+          0.02635889603104506,
+          -0.003248808512744975
+        ],
+        "c2_lvk": [
+          -0.3736732601330558,
+          -0.7017702294558505,
+          0.08686749088742168
+        ],
+        "L_lvk": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "n_lvk": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "cohort": "Train_469",
+      "original_n": 10466,
+      "original_u_min": -8575.875499506155,
+      "i": 0,
+      "j": 10466,
+      "u_min": -8575.875499506155,
+      "u_max": 69.39346324617145,
+      "n": 10466,
+      "models": {
+        "SEOBNRv5HM": {
+          "status": "OUTSIDE_OFFICIAL_RANGE",
+          "detail": "UNSUPPORTED_PRECESSING"
+        },
+        "SEOBNRv5EHM_e0": {
+          "status": "OUTSIDE_OFFICIAL_RANGE",
+          "detail": "UNSUPPORTED_PRECESSING"
+        },
+        "IMRPhenomXHM": {
+          "status": "OUTSIDE_OFFICIAL_RANGE",
+          "detail": "UNSUPPORTED_PRECESSING"
+        },
+        "IMRPhenomTHM": {
+          "status": "OUTSIDE_OFFICIAL_RANGE",
+          "detail": "UNSUPPORTED_PRECESSING"
+        },
+        "SEOBNRv4HM_PA": {
+          "status": "OUTSIDE_OFFICIAL_RANGE",
+          "detail": "UNSUPPORTED_PRECESSING"
+        },
+        "NRHybSur3dq8": {
+          "status": "OUTSIDE_OFFICIAL_RANGE",
+          "detail": "UNSUPPORTED_PRECESSING"
+        },
+        "NRSur7dq4": {
+          "status": "OUTSIDE_OFFICIAL_RANGE",
+          "detail": "UNSUPPORTED_HIGHQ"
+        },
+        "SEOBNRv5PHM_asym": {
+          "status": "OK",
+          "generation_ms": 279.91,
+          "source_mode_grid_sha256": "859bbdbf9bb60d4cbc61c4673d3e2a26c586750c82be44ec09919494c238a7b1",
+          "u_start": -11618.448416275096,
+          "u_end": 95.0
+        },
+        "SEOBNRv5PHM_sym": {
+          "status": "OK",
+          "generation_ms": 239.46,
+          "source_mode_grid_sha256": "42ec65dbab495cefb72ad84738e37f24adb47a925ec78aef1f2198ae45a8b5fc",
+          "u_start": -11617.62230361751,
+          "u_end": 95.0
+        },
+        "IMRPhenomXO4a": {
+          "status": "OK",
+          "generation_ms": 888.25,
+          "source_mode_grid_sha256": "7eac893126a54f675dc2490b6a74431eb69b3f0b02a3b4462b154790785bff11",
+          "u_start": -14335.748467154028,
+          "u_end": 95.0
+        },
+        "IMRPhenomXPNR": {
+          "status": "OK",
+          "generation_ms": 1085.59,
+          "source_mode_grid_sha256": "704aa75bd71a0bc644ccb449921c8be57a765c7ac44e1696af5c30bcdba4ff3c",
+          "u_start": -14335.748467154028,
+          "u_end": 95.0
+        },
+        "IMRPhenomXPHM": {
+          "status": "OK",
+          "generation_ms": 1660.06,
+          "source_mode_grid_sha256": "8adf4a297ba8f38fa0f7bf74a09701bdfd3bce1f2c023de59ced1350fea23cf3",
+          "u_start": -14335.748467154028,
+          "u_end": 95.0
+        },
+        "IMRPhenomXPHM_SpinTaylor": {
+          "status": "OK",
+          "generation_ms": 712.9,
+          "source_mode_grid_sha256": "2a4cbba9d54e5a0ec01781466407b8cab2ab6e039c80e793603fe35c1821438c",
+          "u_start": -14335.748467154028,
+          "u_end": 95.0
+        },
+        "IMRPhenomTPHM": {
+          "status": "OK",
+          "generation_ms": 133.31,
+          "source_mode_grid_sha256": "c60a722aef8c20655b320cba22630d00aae376eb23e74e344c3b912664395ce8",
+          "u_start": -10817.945252483682,
+          "u_end": 95.0
+        },
+        "SEOBNRv4PHM": {
+          "status": "OK",
+          "generation_ms": 3724.11,
+          "source_mode_grid_sha256": "5711e26dee80793c4269da3653503e99322cd8406313dce1a559eccaee03391a",
+          "u_start": -10936.905475191405,
+          "u_end": 95.0
+        },
+        "TEOBResumS_Dali": {
+          "status": "OK",
+          "generation_ms": 390.99,
+          "source_mode_grid_sha256": "09a83b1c768b8a582be9cf2c6a156eb116e2bf915b1741ee6ec709ac11b21683",
+          "u_start": -9838.5,
+          "u_end": 95.0
+        }
+      },
+      "official_count": 9
+    },
+    {
+      "sid": "4291",
+      "geometry": "Extreme mass ratio / strong precession",
+      "source": {
+        "id": "SXS:BBH:4291",
+        "resolution": "Lev4",
+        "file": "Strain_N2.h5",
+        "sha256": "303e20f61a4dd4eee12d3d4a03b0e476172548cd9df94765059f8de62088fd75",
+        "t_ref": 323.5,
+        "M_ref": 1.0,
+        "extrapolation_order": 2
+      },
+      "input": {
+        "q": 14.999102470298029,
+        "chi_eff": 0.037,
+        "chi_p": 0.799,
+        "om_ref": 0.0189593303025413,
+        "f_ref_hz": 16.33662467534952,
+        "M_tot": 75.0,
+        "f_low": 20.0,
+        "f_high": 1024.0,
+        "ecc": 0.0002981,
+        "c1_lvk": [
+          -0.7887950319476021,
+          -0.12789866467374542,
+          0.03940149419125625
+        ],
+        "c2_lvk": [
+          1.4436451101862596e-06,
+          1.3483696979237623e-05,
+          -7.601299259577549e-05
+        ],
+        "L_lvk": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "n_lvk": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "cohort": "Fresh24",
+      "original_n": 15907,
+      "original_u_min": -10442.724883359735,
+      "i": 0,
+      "j": 15907,
+      "u_min": -10442.724883359735,
+      "u_max": 69.39346324617145,
+      "n": 15907,
+      "models": {
+        "IMRPhenomXPNR": {
+          "status": "OUTSIDE_OFFICIAL_RANGE",
+          "detail": "OK_EXTRAP"
+        },
+        "TEOBResumS_Dali": {
+          "status": "OUTSIDE_OFFICIAL_RANGE",
+          "detail": "OK_EXTRAP"
+        },
+        "SEOBNRv5HM": {
+          "status": "OUTSIDE_OFFICIAL_RANGE",
+          "detail": "UNSUPPORTED_PRECESSING"
+        },
+        "SEOBNRv5EHM_e0": {
+          "status": "OUTSIDE_OFFICIAL_RANGE",
+          "detail": "UNSUPPORTED_PRECESSING"
+        },
+        "IMRPhenomXHM": {
+          "status": "OUTSIDE_OFFICIAL_RANGE",
+          "detail": "UNSUPPORTED_PRECESSING"
+        },
+        "IMRPhenomTHM": {
+          "status": "OUTSIDE_OFFICIAL_RANGE",
+          "detail": "UNSUPPORTED_PRECESSING"
+        },
+        "SEOBNRv4HM_PA": {
+          "status": "OUTSIDE_OFFICIAL_RANGE",
+          "detail": "UNSUPPORTED_PRECESSING"
+        },
+        "NRHybSur3dq8": {
+          "status": "OUTSIDE_OFFICIAL_RANGE",
+          "detail": "UNSUPPORTED_PRECESSING"
+        },
+        "NRSur7dq4": {
+          "status": "OUTSIDE_OFFICIAL_RANGE",
+          "detail": "UNSUPPORTED_HIGHQ"
+        },
+        "SEOBNRv5PHM_asym": {
+          "status": "OK",
+          "generation_ms": 355.86,
+          "source_mode_grid_sha256": "0bf814d621c8e846b341f5c36bc3353a095a682dec8caf334e90dc5d1726a2ea",
+          "u_start": -14221.694622856872,
+          "u_end": 95.0
+        },
+        "SEOBNRv5PHM_sym": {
+          "status": "OK",
+          "generation_ms": 294.96,
+          "source_mode_grid_sha256": "e574e590353d6ea5e34bca81d940f0a72c129a5a713cff42c17141d9530e1d08",
+          "u_start": -14219.711952478669,
+          "u_end": 95.0
+        },
+        "IMRPhenomXO4a": {
+          "status": "OK",
+          "generation_ms": 606.27,
+          "source_mode_grid_sha256": "dc85b93e95bdb8f118c4254a5cf6560912c79675bad86714c481504fa8f3dbfc",
+          "u_start": -18258.12019717053,
+          "u_end": 95.0
+        },
+        "IMRPhenomXPHM": {
+          "status": "OK",
+          "generation_ms": 882.11,
+          "source_mode_grid_sha256": "ddad5fb7f52c63f44445acc3a1b1a6cd732f8f2976a0d77801e6b90d4aada04f",
+          "u_start": -18258.12019717053,
+          "u_end": 95.0
+        },
+        "IMRPhenomXPHM_SpinTaylor": {
+          "status": "OK",
+          "generation_ms": 647.67,
+          "source_mode_grid_sha256": "ee4a95a9a4e20b007053b0e3e31c2a12aec561f4368dfea950133032a0350583",
+          "u_start": -18258.12019717053,
+          "u_end": 95.0
+        },
+        "IMRPhenomTPHM": {
+          "status": "OK",
+          "generation_ms": 193.47,
+          "source_mode_grid_sha256": "02c8c267147d54083cc609096f3d610cfcbd4cce3af39052f5a5a0be133bc9bd",
+          "u_start": -13183.436236520472,
+          "u_end": 95.0
+        },
+        "SEOBNRv4PHM": {
+          "status": "OK",
+          "generation_ms": 4317.57,
+          "source_mode_grid_sha256": "13325e4776b5fec8cef345ba5f844769e9d917e24ab16db59f51f261cc1d87bd",
+          "u_start": -13390.955736132835,
+          "u_end": 95.0
+        }
+      },
+      "official_count": 7
+    }
+  ],
+  "projection": "real spin-weight -2 harmonic sum l=2,3, theta=0 or pi/3 phi=0; common window among official successful model waveforms and NR",
+  "reference_sha256": "1145b246046e3d410479369cc255d7a6f84f870f3ec86046abc61e21b84c9220"
+}
